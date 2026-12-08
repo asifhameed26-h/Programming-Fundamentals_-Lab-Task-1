@@ -1,2 +1,2 @@
 # Programming-Fundamentals_-Lab-2
-This repository contains Lab Task 01 of Programming Fundamentals, featuring basic C++ programs focused on user input, arithmetic operations, unit conversion, and simple calculations. It covers fundamental programming concepts such as variables, input/output statements, operators, and mathematical formulas.
+This repository contains all the C++ programs completed as part of Programming Fundamentals Lab Task 1. It covers basic programming concepts, user input/output, variables, arithmetic operations, sum, average, product, miles-to-kilometres conversion, student information, total fee calculation, and age conversion from years into months and days.
